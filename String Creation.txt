@@ -1,0 +1,30 @@
+String Creation 
+
+===Specify size first (New Keyword)
+
+int[] number =new int[5]; 
+String[] names =new String[3];
+number[0] =10;
+number[1] =20;
+   
+
+=== Declare First, Create Later
+
+int[] scores;
+scores = new int[4];
+
+===Direct initialization(Values Known Upfront)
+
+int[] marks={75,82,90,68};
+String[] cities = {"pune","Mumbai","Nagpur"};
+int[] moreMarks = new int[]{10,20,30};
+
+=== Creat a 2D Array(Rows & Columans)
+//2 rows , 3 columns (all 0 initially)
+int[][] grid =new int[2][3];
+int[][] matrix = {
+{1,2,3},
+{4,5,6},
+};
+
+

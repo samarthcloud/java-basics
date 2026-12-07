@@ -1,0 +1,72 @@
+GIT Command's
+1. Setup Ani Repo Suru Karne
+git init — Current folder la navin Git repository banavto.
+
+git clone <url> — GitHub varun repo local machine var copy karto.
+
+git config --global user.name "Nav" — Tumche Git username set karto.
+
+git config --global user.email "email@example.com" — Tumche Git email set karto.
+
+git config --list — Current Git settings dakhavto.
+
+2. Status Ani Change Tracking
+git status — Kontya files modify zalet, untracked ahet, kiwa stage zalet te dakhavto.
+
+git diff — Unstaged changes (line by line) dakhavto.
+
+git diff --staged — Stage kelelya changes madhla farak dakhavto.
+
+git log --oneline — Commit history ek-ek line madhe dakhavto
+
+3. Stage Ani Commit Karne
+git add <file-name> — Specific file staging area madhe takto.
+
+git add . — Saglya changed/new files stage karto.
+
+git commit -m "Message" — Staged changes cha snapshot message sobat save karto.
+
+git commit --amend -m "Navin message" — Shevtcha commit message (kiwa tyat add kelele changes) update karto.
+
+4. Branching Ani Merging
+git branch — Local branches dakhavto (current branch la * asto).
+
+git branch <branch-name> — Navin branch banavto.
+
+git checkout <branch-name> — Dusrya branch var jato (junyachi paddhat).
+
+git switch <branch-name> — Dusrya branch var jato (navin/clean paddhat).
+
+git switch -c <branch-name> — Navin branch banavun tyavar direct jato.
+
+git merge <branch-name> — Dusrya branch che changes current branch madhe merge karto.
+
+git branch -d <branch-name> — Merge zaleli branch delete karto
+
+5. GitHub (Remote) Commands
+git remote -v — Connected remote URLs (origin) dakhavto.
+
+git remote add origin <url> — Local repo la GitHub repo sobat link karto.
+
+git push -u origin <branch> — Pahilya veli branch push karun upstream link set karto.
+
+git push — Navin commits GitHub var pathavto.
+
+git pull — GitHub varun latest changes gheun current branch madhe merge karto.
+
+git fetch — Merge na karta fakt GitHub varche navin updates download karto.
+
+6. Undo, Reset Ani Fix Karne
+git restore <file> — Working directory madhla unstaged badal cancel karto.
+
+git restore --staged <file> — File unstage karto (changes rahatat).
+
+git revert <commit-hash> — Junya commit cha ulta commit banavun safe undo karto.
+
+git reset --soft HEAD~1 — Shevtcha 1 commit undo karto, pan changes staged rahtat.
+
+git reset --hard HEAD~1 — Shevtcha 1 commit ani tyache local changes purnpane kadhun takto (parishramane vapra).
+
+git stash — Commit na karta sadyache changes baajula (temporary) save karto.
+
+git stash pop — Stash kelele changes parat aanun stash list madhun kadhto.
